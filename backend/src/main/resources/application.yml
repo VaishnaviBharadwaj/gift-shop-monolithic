@@ -5,6 +5,14 @@ spring:
     active: test
   application:
     name: gift-shop
+  mail:
+    host: smtp.sendgrid.net
+    port: 25
+    ssl: no
+    tls: yes
+    username: apikey
+    password: YOUR_SENDGRID_API_KEY
+    protocol: smtp
 
 # JTW Config
 jwt:
