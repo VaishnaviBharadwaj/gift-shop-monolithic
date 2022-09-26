@@ -27,7 +27,7 @@ google:
 facebook:
   TOKEN_VALIDATION_URL: https://graph.facebook.com/me?access_token=
 
-stripe: 
+stripe:
   key: ${stripe_key:YOUR_STRIPE_API_KEY}
 
 razor:
